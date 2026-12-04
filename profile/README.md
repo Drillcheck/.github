@@ -1,11 +1,23 @@
-# DrillCheck
+<p align="center">
+  <a href="https://drillcheck.app">
+    <img src="./logo.svg" alt="DrillCheck Logo" width="76" height="76" />
+  </a>
+</p>
 
-**Hands-on Terminal, Git & Technical Check platform — right in your browser.**
+<h1 align="center">DrillCheck</h1>
 
-[![Website](https://img.shields.io/badge/drillcheck.app-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drillcheck.app)
-[![Terminal Lab](https://img.shields.io/badge/Terminal_%26_Git_Lab-10B981?style=for-the-badge&logo=gnubash&logoColor=white)](https://drillcheck.app/terminal-lab/notebook)
-[![3-Min Check](https://img.shields.io/badge/3--Min_Check-0EA5E9?style=for-the-badge&logo=checkmarx&logoColor=white)](https://drillcheck.app/check)
-[![Courses](https://img.shields.io/badge/Courses-6366F1?style=for-the-badge&logo=bookstack&logoColor=white)](https://drillcheck.app/course)
+<p align="center">
+  <strong>Hands-on Terminal, Git &amp; Technical Check platform — right in your browser.</strong>
+</p>
+
+<p align="center">
+  <a href="https://drillcheck.app"><img src="https://img.shields.io/badge/drillcheck.app-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="drillcheck.app" /></a>
+  <a href="https://drillcheck.app/terminal-lab/notebook"><img src="https://img.shields.io/badge/Terminal_%26_Git_Lab-10B981?style=for-the-badge&logo=gnubash&logoColor=white" alt="Terminal & Git Lab" /></a>
+  <a href="https://drillcheck.app/check"><img src="https://img.shields.io/badge/3--Min_Check-0EA5E9?style=for-the-badge&logo=checkmarx&logoColor=white" alt="3-Min Check" /></a>
+  <a href="https://drillcheck.app/course"><img src="https://img.shields.io/badge/Courses-6366F1?style=for-the-badge&logo=bookstack&logoColor=white" alt="Courses" /></a>
+</p>
+
+<br />
 
 DrillCheck helps developers and learners practice real-world engineering workflows without local setup friction — from Linux shell pipelines and Conda environments to Git conflict resolution, live GitHub PRs, and rapid technical checks.
 
