@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://drillcheck.app">
-    <img src="./logo.svg" alt="DrillCheck Logo" width="76" height="76" />
+    <img src="https://raw.githubusercontent.com/Drillcheck/.github/main/profile/logo.svg" alt="DrillCheck Logo" width="76" height="76" />
   </a>
 </p>
 
